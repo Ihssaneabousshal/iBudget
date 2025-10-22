@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root{
+  --primary-navy:#001a74 ;
+  --primary-blue: #D5F1FD;
+  --primary-yellow: #262626;
+  --primary-green: #BCF1DD;
+  --primary-purple: #D8AFEF;
+  --primary-gray: #F2F5FA;
+  --secondary-green: #8EC9B3;
+  --secondary-gray:#84A2BB;
+  font-family: "Poppins", sans-serif;
+}
+body{
+  @apply  h-screen
+}
+
+
+.container{
+  @apply  h-full mx-auto  flex flex-col gap-3
+}
+.header{
+  @apply w-full flex h-1/18 gap-2 flex-shrink-0
+}
+.icon{
+  @apply h-full aspect-square hover:cursor-pointer flex justify-center items-center
+}
+
+.date{
+  @apply h-full rounded-xl flex-1 text-xs font-medium text-center hover:cursor-pointer active:bg-(--secondary-gray) border-2 border-(--primary-gray)
+}
+.main{
+  @apply flex-1  flex flex-col gap-5 min-h-0
+}
+.row{
+  @apply flex-1 flex gap-6  min-h-0
+}
+.left_widget{
+  @apply h-full w-1/3  flex 
+}
+.right_widget{
+  @apply h-full flex-1 
+}
+.expenses{
+  @apply flex-col gap-4
+}
+.ticket{
+  @apply w-full rounded-xl flex-1 min-h-0  flex flex-col justify-around px-3 
+}
+
+table, th {
+  border: 1px solid var(--primary-gray);
+  border-collapse: collapse;
+  @apply px-6 py-3 text-xs font-bold text-(--primary-navy)
+}
+.form_container{
+  border: 2px solid var(--primary-gray);
+  @apply rounded-lg p-7 flex flex-col gap-4 justify-around items-center  w-[70%] h-[70%]
+}
+input {
+  @apply border-1 border-gray-300 px-4 py-1 rounded-md w-full
+}
+label{
+  @apply text-xs font-medium
+}
+input::placeholder {
+  @apply text-xs font-normal text-(--secondary-gray)
+}
+.input_error{
+  @apply text-xs text-red-600 font-mono
+}
+td{
+  @apply px-6 py-3 relative
+}
+
+.prim_tr_text{
+  @apply text-sm font-medium text-(--primary-navy)
+}
+.sec_tr_text{
+  @apply text-xs font-mono text-(--secondary-gray)
+}
+
+button{
+  @apply hover:cursor-pointer
+}
+select{
+  @apply border-1 border-gray-300 px-4 py-1 rounded-md 
+}
+
